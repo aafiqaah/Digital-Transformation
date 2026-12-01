@@ -1,0 +1,6 @@
+{
+  "name": "MOST JobFlow",
+  "description": "Printing order management and workflow prototype for Malaysian printing SME MOST Printing Enterprise",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
